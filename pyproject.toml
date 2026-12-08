@@ -1,0 +1,10 @@
+[project]
+name = "indrava-quickstart-python"
+version = "0.1.0"
+description = "Runnable Python starter for the Indrava API"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["indrava>=0.1.0,<0.2"]
+
+[tool.ruff]
+line-length = 100
